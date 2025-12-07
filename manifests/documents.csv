@@ -1,0 +1,16 @@
+doc_id,category,path,source_language,notes
+hum_001,01-Hum,data/01_hum/hum_001.txt,en,human text sample
+hum_002,01-Hum,data/01_hum/hum_002.txt,en,human text sample
+hum_002,01-Hum,data/01_hum/hum_003.txt,en,human text sample
+mt_001,02-MT,data/02_trans/trans_001.txt,am,translated amharic human text sample
+mt_002,02-MT,data/02_trans/trans_002.txt,am,translated amharic human text sample
+mt_002,02-MT,data/02_trans/trans_003.txt,am,translated amharic human text sample
+ai_001,03-AI,data/03_ai/ai_001.txt,en,ChatGPT raw output
+ai_002,03-AI,data/03_ai/ai_002.txt,en,ChatGPT raw output
+ai_002,03-AI,data/03_ai/ai_003.txt,en,ChatGPT raw output
+maned_001,05-ManEd,data/05_maned/maned_001.txt,en,AI + human edits
+maned_001,05-ManEd,data/05_maned/maned_002.txt,en,AI + human edits
+maned_001,05-ManEd,data/05_maned/maned_003.txt,en,AI + human edits
+para_001,06-Para,data/06_para/para_001.txt,en,AI → paraphraser
+para_001,06-Para,data/06_para/para_002.txt,en,AI → paraphraser
+para_001,06-Para,data/06_para/para_003.txt,en,AI → paraphraser

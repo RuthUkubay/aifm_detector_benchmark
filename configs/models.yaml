@@ -1,0 +1,70 @@
+models:
+  - name: "Check For AI"
+    id: check-for-ai
+    type: custom_http
+    url: "https://checkforai.com"
+
+  - name: "Compilatio"
+    id: compilatio
+    type: custom_http
+    url: "https://ai-detector.compilatio.net/"
+
+  - name: "Content at Scale"
+    id: content-at-scale
+    type: custom_http
+    url: "https://contentatscale.ai/ai-content-detector/"
+
+  - name: "Crossplag"
+    id: crossplag
+    type: custom_http
+    url: "https://crossplag.com/ai-content-detector/"
+
+  - name: "DetectGPT"
+    id: detectgpt
+    type: custom_http
+    url: "https://detectgpt.ericmitchell.ai/"
+
+  - name: "Go Winston"
+    id: go-winston
+    type: custom_http
+    url: "https://gowinston.ai"
+
+  - name: "GPT Zero"
+    id: gpt-zero
+    type: custom_http
+    url: "https://gptzero.me/"
+
+  - name: "GPT-2 Output Detector Demo"
+    id: gpt2-output-detector-demo
+    type: custom_http
+    url: "https://openai-openai-detector.hf.space/"
+
+  - name: "OpenAI Text Classifier"
+    id: openai-text-classifier
+    type: custom_http
+    url: "https://platform.openai.com/ai-text-classifier"
+
+  - name: "PlagiarismCheck"
+    id: plagiarismcheck
+    type: custom_http
+    url: "https://plagiarismcheck.org/"
+
+  - name: "Turnitin"
+    id: turnitin
+    type: custom_http
+    url: "https://demo-ai-writing-10.turnitin.com/home/"
+
+  - name: "Writeful GPT Detector"
+    id: writeful-gpt-detector
+    type: custom_http
+    url: "https://x.writefull.com/gpt-detector"
+
+  - name: "Writer"
+    id: writer
+    type: custom_http
+    url: "https://writer.com/ai-content-detector/"
+
+  - name: "ZeroGPT"
+    id: zerogpt
+    type: custom_http
+    url: "https://www.zerogpt.com/"
